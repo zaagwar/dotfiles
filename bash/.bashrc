@@ -1,0 +1,1 @@
+/home/xzfed/.bashrc
