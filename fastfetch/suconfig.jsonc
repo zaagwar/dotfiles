@@ -1,0 +1,164 @@
+{
+	"$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+	"logo": {
+		"padding": {
+			"top": 2,
+			"left": 1,
+			"right": 2
+		}
+	},
+
+	"display": {
+		"separator": " \t"
+	},
+
+	"modules": [
+		{
+			"type": "custom",
+			"format": "{#37;2}┌────────────────────────── {#97}Software{#37} ──────────────────────────┐"
+		},
+		{
+			"type": "os",
+			"key": "{#separator}{#37;2}│   {#93}OS",
+			"format": "\t\t{pretty-name} {arch}"
+		},
+		{
+			"type": "kernel",
+			"key": "{#separator}{#37;2}│    {#93}┗━{#0;93}Kernel",
+			"format": "\t  {sysname} {release}"
+		},
+		{
+			"type": "initsystem",
+			"key": "{#separator}{#37;2}│    {#93}┗━{#0;93}Init",
+			"format": "\t  {name} {version}"
+		},
+		{
+			"type": "shell",
+			"key": "{#separator}{#37;2}│   {#93}Shell",
+			"format": "\t{pretty-name} {version}"
+		},
+		{
+			"type": "wm",
+			"key": "{#separator}{#37;2}│   {#93}WM",
+			"format": "\t\t{pretty-name}"
+		},
+		{
+			"type": "processes",
+			"key": "{#separator}{#37;2}│   {#93}Procs",
+			"format": "\t{result}"
+		},
+		{
+			"type": "custom",
+			"format": "{#37;2}└──────────────────────────────────────────────────────────────┘"
+		},
+
+		{
+			"type": "custom",
+			"format": "{#37;2}┌────────────────────────── {#97}Hardware{#37} ──────────────────────────┐"
+		},
+		{
+			"type": "board",
+			"key": "{#separator}{#37;2}│  {#0;2;91} Motherboard",
+			"format": "{vendor} {name}"
+		},
+		{
+			"type": "bios",
+			"key": "{#separator}{#37;2}│    {#91}┗━{#0;91}UEFI",
+			"format": "\t  {version} ({release}, {date})"
+		},
+		{
+			"type": "cpu",
+			"key": "{#separator}{#37;2}│  {#0;2;91} CPU",
+			"format": "\t{name} {cores-physical}C {cores-logical}T {#2;98}@ {freq-max}"
+		},
+		{
+			"type": "cpuusage",
+			"key": "{#separator}{#37;2}│    {#91}┗━{#0;91}Load",
+			"format": "\t  {avg}"
+		},
+		{
+			"type": "cpucache",
+			"key": "{#separator}{#37;2}│    {#91}┗━{#0;91}{level} Cache",
+			"format": "  {#4}{sum}{#0}"
+		},
+		{
+			"type": "gpu",
+			"key": "{#separator}{#37;2}│  {#0;2;91} GPU",
+			"format": "\t{vendor} {name}"
+		},
+		{
+			"type": "gpu",
+			"key": "{#separator}{#37;2}│    {#91}┗━{#0;91}Driver",
+			"format": "\t  {driver}"
+		},
+		{
+			"type": "memory",
+			"key": "{#separator}{#37;2}│  {#0;2;91} RAM",
+			"format": "\t{used} / {#4}{total}{#0} ({percentage})"
+		},
+		{
+			"type": "physicalmemory",
+			"key": "{#separator}{#37;2}│    {#91}┗━{#0;91}Module",
+			"format": "\t  {#4}{size}{#0} {form-factor} {type} {#2;98}@ {running-speed}MT/s"
+		},
+		{
+			"type": "physicaldisk",
+			"namePrefix": "SHGP31", // hard-coded. Change if necessary
+			"key": "{#separator}{#37;2}│  {#0;2;91} SSD",
+			"format": "\t{#97}{#4}{size}{#0} {interconnect}"
+		},
+		{
+			"type": "disk",
+			"key": "{#separator}{#37;2}│    {#91}┗━{#0;91}{mountpoint}\t",
+			"format": "  {size-used} / {#4}{size-total}{#0} ({size-percentage})\t[{filesystem}]",
+			"folders": "/boot:/home:/"
+		},
+		{
+			"type": "swap",
+			"key": "{#separator}{#37;2}│    {#91}┗━{#0;91}Swap",
+			"format": "\t  {used} / {#4}{total}{#0} ({percentage})"
+		},
+		{
+			"type": "physicaldisk",
+			"namePrefix": "WD Game Drive", // hard-coded. Change if necessary
+			"key": "{#separator}{#37;2}│  {#0;2;91} HDD\t",
+			"format": "\t{#97}{#4}{size}{#0}"
+		},
+		{
+			"type": "disk",
+			"key": "{#separator}{#37;2}│    {#91}┗━{#0;91}{mountpoint}",
+			"folders": "/mnt/big" // Hard-coded. Change if necessary
+		},
+		{
+			"preciseRefreshRate": true,
+			"type": "display",
+			"key": "{#separator}{#37;2}│  {#0;2;91} Monitor",
+			"format": "\t({name}) {width}x{height} {#2;98}@ {refresh-rate}Hz"
+		},
+		/*
+		{
+			"type": "sound",
+			"key": "{#separator}{#37;2}│  {#0;2;91} Headphones",
+			"format": "{name}"
+		},
+		*/
+
+	/* My keyboard's name is too big
+	{
+	  "type": "mouse",
+	  "key": "{#separator}{#37;2}│  {#0;2;91} HID",
+	  "format": "\t{name}"
+	},
+	*/
+
+	{
+		"type": "custom",
+		"format": "{#37;2}│"
+	},
+	{
+		"type": "custom",
+		"format": "{#37;2}└──────────────────────────────────────────────────────────────┘"
+	}
+	]
+}

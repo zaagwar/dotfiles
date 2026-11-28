@@ -1,1 +1,174 @@
-/home/xzfed/.config/fastfetch/config.jsonc
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "padding": {
+      "top": 2,
+      "left": 1,
+      "right": 2
+    }
+  },
+  "display": {
+    "separator": "  \t"
+  },
+  "modules": [
+	{
+	  "type": "custom",
+	  "format": "{#37;2}╭───────────────────────────── {#97}Other{#37}"
+	},
+    {
+      "type": "uptime",
+      "key": "{#separator}{#37;2}│  {#38;5;255} Uptime\t"
+    },
+	{
+	  "type": "locale",
+	  "key": "{#separator}{#37;2}│  {#38;5;255} Locale\t",
+	},
+    {
+      "type": "terminalfont",
+      "key": "{#separator}{#37;2}│  {#38;5;255} Font\t"
+    },
+	{
+	  "type": "media",
+	  "key": "{#separator}{#37;2}│  {#38;5;255} Song",
+	  "format": "\t{title}"
+	},
+	{
+	  "type": "custom",
+	  "format": "{#37;2}╰──────────────────────────────────────────────────────────────────╮"
+	},
+	{
+	  "type": "custom",
+	  "format": "{#37;2}╭──────────────────────────── {#97}Software{#37} ────────────────────────────╯"
+	},
+    {
+      "type": "terminal",
+      "key": "{#separator}{#37;2}│  {#38;5;195} Terminal\t",
+    },
+    {
+      "type": "shell",
+      "key": "{#separator}{#37;2}│  {#38;5;195} Shell",
+	  "format": "\t{pretty-name} {version}"
+    },
+    {
+      "type": "wm",
+      "key": "{#separator}{#37;2}│  {#38;5;195} WM",
+	  "format": "\t{pretty-name} ({protocol-name})"
+    },
+	{
+	  "type": "initsystem",
+	  "key": "{#separator}{#37;2}│  {#38;5;195} Init",
+	  "format": "\t{name} {version}"
+	},
+    {
+      "type": "os",
+      "key": "{#separator}{#37;2}│  {#38;5;195} OS",
+	  "format": "\t{pretty-name} {arch}"
+    },
+    {
+      "type": "kernel",
+      "key": "{#separator}{#37;2}│  {#38;5;195} Kernel",
+	  "format": "\t{sysname} {release}"
+    },
+	{
+	  "type": "bios",
+	  "key": "{#separator}{#37;2}│  {#38;5;195} UEFI",
+	  "format": "\t{version} ({release}, {date})"
+	},
+	{
+	  "type": "custom",
+	  "format": "{#37;2}╰──────────────────────────────────────────────────────────────────╮"
+	},
+	{
+	  "type": "custom",
+	  "format": "{#37;2}╭──────────────────────────── {#97}Hardware{#37} ────────────────────────────╯"
+	},
+	{
+	  "type": "board",
+	  "key": "{#separator}{#37;2}│  {#38;5;223} Motherboard",
+	  "format": "{vendor} {name}"
+	},
+    {
+      "type": "cpu",
+      "key": "{#separator}{#37;2}│  {#38;5;223} CPU",
+	  "format": "\t{name} {cores-physical}C {cores-logical}T {#2;98}@ {freq-max}"
+    },
+	{
+	  "type": "cpucache",
+	  "key": "{#separator}{#37;2}│   {#38;5;223} ┗━{level} Cache",
+	  "format": "  {#1}{sum}{#0}"
+	},
+    {
+      "type": "gpu",
+      "key": "{#separator}{#37;2}│  {#38;5;223} GPU",
+	  "format": "\t{vendor} {name}"
+    },
+	{
+	  "type": "gpu",
+	  "key": "{#separator}{#37;2}│   {#38;5;223} ┗━Driver",
+	  "format": "\t  {driver}"
+	},
+    {
+      "type": "memory",
+      "key": "{#separator}{#37;2}│  {#38;5;223} RAM",
+	  "format": "\t{used} / {#1;3}{total}{#0} ({percentage})"
+    },
+	{
+	  "type": "physicalmemory",
+	  "key": "{#separator}{#37;2}│   {#38;5;223} ┗━Module",
+	  "format": "\t  {#1;3}{size}{#0} {form-factor} {type} {#2;98}@ {running-speed} MT/s"
+	},
+	{
+	  "type": "physicaldisk",
+	  "namePrefix": "SHGP31", // hard-coded. Change if necessary
+	  "key": "{#separator}{#37;2}│  {#38;5;223} SSD",
+	  "format": "\t{#97}{#1;3}{size}{#0} {interconnect}"
+	},
+	{
+	  "type": "disk",
+	  "key": "{#separator}{#37;2}│   {#38;5;223} ┗━{mountpoint}\t",
+	  "format": "  {size-used} / {#1;3}{size-total}{#0} ({size-percentage})\t[{filesystem}]",
+	  "folders": "/:/boot:/home"
+	},
+	{
+	  "type": "swap",
+	  "key": "{#separator}{#37;2}│   {#38;5;223} ┗━Swap",
+	  "format": "\t  {used} / {#1;3}{total}{#0} ({percentage})"
+	},
+	{
+	  "type": "physicaldisk",
+	  "namePrefix": "WD Game Drive", // hard-coded. Change if necessary
+	  "key": "{#separator}{#37;2}│  {#38;5;223} HDD\t",
+	  "format": "\t{#97}{#1;3}{size}{#0}"
+	},
+    {
+      "type": "disk",
+	  "key": "{#separator}{#37;2}│   {#38;5;223} ┗━{mountpoint}",
+	  "format": "  {size-used} / {#1;3}{size-total}{#0} ({size-percentage})\t[{filesystem}]",
+      "folders": "/mnt/big"
+    },
+    {
+	  "preciseRefreshRate": true,
+      "type": "display",
+      "key": "{#separator}{#37;2}│  {#38;5;223} Monitor",
+	  "format": "\t({name}) {width}x{height} {#2;98}@ {refresh-rate} Hz"
+    },
+	{
+	  "type": "sound",
+	  "key": "{#separator}{#37;2}│  {#38;5;223} Headphones",
+	  "format": "{name}"
+	},
+	{
+	  "type": "custom",
+	  "format": "{#37;2}╰──────────────────────────── {#97}Archbtw{#37}"
+	}
+
+
+	/* my keyboard name is too long
+	{
+	  "type": "mouse",
+	  "key": "{#separator}│  {#97} HID",
+	  "format": "\t{name}"
+	},
+	*/
+  ]
+}

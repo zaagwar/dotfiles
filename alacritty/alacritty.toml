@@ -1,1 +1,20 @@
-/home/xzfed/.config/alacritty/alacritty.toml
+#[general]
+general.import = [
+  "/usr/lib/node_modules/alacritty-themes/themes/Visibone.toml"
+]
+
+[debug]
+persistent_logging = true
+
+[window]
+opacity = 0.80
+
+[font]
+size = 8.5
+
+  [font.normal]
+  family = "BigBlueTermPlus Nerd Font Mono"
+  style = "Regular"
+
+[terminal]
+shell = { program = "/usr/bin/bash", args = ["--login"] }
